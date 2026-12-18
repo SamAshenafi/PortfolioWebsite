@@ -20,6 +20,6 @@ npm test -- --watchAll=false
 npm run build
 ```
 
-The generated production folder is `build/`. The résumé PDF in `public/Sam-Ashenafi-Public-Resume.pdf` is generated from confirmed résumé facts; it intentionally contains a professional email and city/region rather than a street address or phone. To regenerate it, install the Python `reportlab` package and run `python scripts/generate_public_resume.py`.
+The generated production folder is `build/`. The résumé PDF in `public/Sam-Ashenafi-Public-Resume.pdf` uses Sam's original IT-support résumé layout and content, with only the street address replaced by city and state. Replace this asset with the next approved résumé PDF rather than regenerating it from the older layout script.
 
 **Content notes:** the new Active Directory lab is a proposed future project, not a completed accomplishment. The existing lab is described as prior hands-on work per résumé. Building Dreams is listed without a source link because the GitHub repo is currently empty. The portfolio intentionally omits private school data, a fabricated LinkedIn URL, and personal music integration details. Update the lab's project details only after completing and documenting the new lab.
