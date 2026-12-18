@@ -1,25 +1,76 @@
-# Sam Ashenafi | IT Support & Systems Portfolio
+# Sam Ashenafi | Professional Portfolio
 
-React portfolio featuring IT support experience, a previous Windows Server / Active Directory home lab, software projects, education and a privacy-conscious public résumé. Uses a responsive layout, native accessible controls, and no external runtime service.
+My personal portfolio website presents my background in IT support, systems administration, and software development. I am a Computer Science graduate from Louisiana State University based in the Washington, DC metropolitan area.
 
-## Local development
-```sh
+**Live website:** [sashenafi.net](https://sashenafi.net)
+
+## What the website includes
+
+- **Experience:** Technical support and end-user assistance at Family Day Home, and frontend development, troubleshooting, and user training at ProudMe.
+- **Projects:** A filterable collection of infrastructure, software, and game development projects, with technical details, source links where available, and video demonstrations.
+- **Technical skills:** Windows troubleshooting, Active Directory, networking, programming languages, frameworks, and development tools.
+- **Education and résumé:** My LSU degree and a downloadable IT support résumé.
+- **Contact:** Direct email and GitHub links.
+
+## Featured projects
+
+| Project | Technologies | Overview |
+| --- | --- | --- |
+| Active Directory Home Lab | Windows Server, AD DS, Group Policy, DNS, DHCP | Simulated Windows domain administration and identity management. |
+| Daycare Management System | Java, SQLite, JDBC | Relational database application for childcare operations. |
+| ProudMe | React, Material UI, OpenAI API | Educational web application contributions and technical support. |
+| Building Dreams | HTML, CSS, JavaScript, Bootstrap | Interactive computer-parts selection and pricing in a team project. |
+
+The website also showcases Project: Fox, Hop, and an alarm clock application.
+
+## Technical stack
+
+- React 18 and JavaScript
+- CSS and responsive layouts
+- React Testing Library and Jest
+- Create React App build tooling
+- GitHub for version control
+- Vercel for hosting and production deployments
+
+## Run locally
+
+Requires Node.js 24 and npm.
+
+```bash
+git clone https://github.com/SamAshenafi/PortfolioWebsite.git
+cd PortfolioWebsite
 npm ci
 npm start
 ```
-Open http://localhost:3000. The approved **Signal** layout is the public production portfolio. The private/local design review is available at `http://localhost:3000/?review=1`; it includes four complete designs and the same verified experience and project data:
-- Signal — modern technical portfolio (recommended)
-- Editorial — light narrative and horizontal project case studies
-- Operations — workstation-style quick-scan layout
-- Casebook — project-first visual gallery
 
-All designs support responsive navigation, filtering, project detail expansion, demo video playback, contact links, and a résumé download. The review selector is available in local development or the separately hosted private design review, but is disabled on the public production site. No design needs to be published to review it.
+Open [http://localhost:3000](http://localhost:3000) in your browser.
 
-```sh
-npm test -- --watchAll=false
+### Tests and production build
+
+```bash
+npm test -- --watchAll=false --runInBand
 npm run build
 ```
 
-The generated production folder is `build/`. The résumé PDF in `public/Sam-Ashenafi-Public-Resume.pdf` uses Sam's original IT-support résumé layout and content, with only the street address replaced by city and state. Replace this asset with the next approved résumé PDF rather than regenerating it from the older layout script.
+The optimized production build is generated in the `build/` directory. The main branch is connected to Vercel for production deployment.
 
-**Content notes:** the new Active Directory lab is a proposed future project, not a completed accomplishment. The existing lab is described as prior hands-on work per résumé. Building Dreams is listed without a source link because the GitHub repo is currently empty. The portfolio intentionally omits private school data, a fabricated LinkedIn URL, and personal music integration details. Update the lab's project details only after completing and documenting the new lab.
+## Project structure
+
+```text
+src/
+  App.js             Portfolio components and interactions
+  App.css            Component styling and responsive layouts
+  portfolioData.js   Experience, projects and skills
+  App.test.js        Application interaction tests
+public/
+  media/             Project images
+  *.mp4              Project demonstrations
+  Sam-Ashenafi-Public-Resume.pdf
+vercel.json          Deployment routing configuration
+```
+
+## Contact
+
+- Portfolio: [sashenafi.net](https://sashenafi.net)
+- GitHub: [SamAshenafi](https://github.com/SamAshenafi)
+- Email: [Contact me](mailto:s4shenafi@gmail.com)
